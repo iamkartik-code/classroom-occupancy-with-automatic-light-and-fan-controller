@@ -1,0 +1,18 @@
+# ECE Project: [CLASSROOM OCCUPANCY WITH AUTOMATIC LIGHT AND FAN CONTROLLER]
+
+This project is created for my Electronics and Communication Engineering assignment.
+
+## 🔧 Components Used
+- Arduino UNO
+- Ultrasonic sensor
+- Relay module
+- LED / Fan
+- Breadboard & wires
+
+## 📝 Description
+This project automatically controls lights and fan based on sensor input.
+
+## 📁 Project Files
+- Circuit Diagram
+- Source Code
+- Report PDF
